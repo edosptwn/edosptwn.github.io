@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Dosen Sistem Informasi & Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter untuk keterbacaan modern -->
+    <link href="Portofolio.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">SI<span>Dev.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#keahlian">Keahlian</a></li>
+                <li><a href="#proyek">Proyek Live</a></li>
+                <li><a href="#akademik">Akademik</a></li>
+                <li><a href="#kontak" class="btn-nav">Kontak</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="tentang">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <span class="badge">Dosen Sistem Informasi & Web Practitioner</span>
+                <h1>Halo, Saya <span class="highlight">Edo Septiawan, S.Kom., M.Kom</span></h1>
+                <p>Menjembatani teori Sistem Informasi di ruang kelas dengan praktik nyata pengembangan web modern. Berpengalaman membangun dan melakukan <em>hosting</em> berbagai aplikasi berbasis web yang fungsional dan terukur.</p>
+                <div class="hero-buttons">
+                    <a href="#proyek" class="btn btn-primary">Lihat Proyek Live</a>
+                    <a href="#akademik" class="btn btn-outline">Profil Akademik</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Ganti src dengan foto profil Anda -->
+                <div class="hero-image">
+                    <img src="images/Foto Profil.JPG" alt="Foto Profil" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Keahlian Teknis & Akademik -->
+    <section class="skills section" id="keahlian">
+        <div class="container">
+            <h2 class="section-title">Kompetensi Utama</h2>
+            <p class="section-subtitle">Perpaduan keahlian pengajaran sistem informasi dan implementasi teknis web.</p>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Frontend Web Development</h3>
+                    <p>Membangun antarmuka pengguna yang responsif, cepat, dan mudah diakses menggunakan <strong>HTML5, CSS3, dan Vanilla JavaScript</strong>.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Web Hosting & Deployment</h3>
+                    <p>Konfigurasi domain, SSL, cPanel, GitHub Pages, Vercel, maupun VPS agar proyek siap diakses publik secara stabil.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Analisis & Perancangan Sistem</h3>
+                    <p>Pemodelan proses bisnis, perancangan basis data, SDLC, dan tata kelola sistem informasi untuk kebutuhan organisasi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portofolio Proyek (Dengan Filter Interaktif) -->
+    <section class="projects section bg-light" id="proyek">
+        <div class="container">
+            <h2 class="section-title">Portofolio & Proyek Live</h2>
+            <p class="section-subtitle">Kumpulan proyek web yang telah selesai dibangun dan berhasil di-hosting.</p>
+
+            <!-- Tombol Filter -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua Proyek</button>
+                <button class="filter-btn" data-filter="akademik">Sistem Akademik</button>
+                <button class="filter-btn" data-filter="web">Aplikasi Web Umum</button>
+                <button class="filter-btn" data-filter="edukasi">Media Pembelajaran</button>
+            </div>
+
+            <!-- Grid Proyek -->
+            <div class="projects-grid">
+                <!-- Proyek 1 -->
+                <article class="project-card" data-category="akademik">
+                    <div class="project-header">
+                        <span class="tag">Sistem Akademik</span>
+                        <span class="status-live">● Live Hosted</span>
+                    </div>
+                    <h3>Sistem Informasi Monitoring Skripsi</h3>
+                    <p>Aplikasi web untuk memantau progres bimbingan mahasiswa, jadwal seminar, dan arsip digital tugas akhir.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>cPanel Hosting</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://contoh-domain-anda.com" target="_blank" class="link-demo">Kunjungi Website &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Proyek 2 -->
+                <article class="project-card" data-category="edukasi">
+                    <div class="project-header">
+                        <span class="tag">Media Pembelajaran</span>
+                        <span class="status-live">● Live Hosted</span>
+                    </div>
+                    <h3>Simulator Algoritma & Struktur Data</h3>
+                    <p>Media pembelajaran interaktif berbasis web untuk membantu mahasiswa memvisualisasikan proses sorting dan searching.</p>
+                    <div class="tech-stack">
+                        <span>HTML5</span><span>CSS Grid</span><span>JS DOM</span><span>Vercel</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://contoh-domain-anda.com" target="_blank" class="link-demo">Kunjungi Website &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Proyek 3 -->
+                <article class="project-card" data-category="web">
+                    <div class="project-header">
+                        <span class="tag">Aplikasi Web Umum</span>
+                        <span class="status-live">● Live Hosted</span>
+                    </div>
+                    <h3>Portal Digital UMKM & Pengabdian</h3>
+                    <p>Website profil dan katalog produk digital hasil program pengabdian kepada masyarakat untuk digitalisasi UMKM lokal.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Custom Domain</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://contoh-domain-anda.com" target="_blank" class="link-demo">Kunjungi Website &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pengajaran & Publikasi -->
+    <section class="academic section" id="akademik">
+        <div class="container">
+            <h2 class="section-title">Fokus Pengajaran & Riset</h2>
+            <p class="section-subtitle">Mata kuliah yang diampu dan minat penelitian di bidang Sistem Informasi.</p>
+            
+            <div class="academic-wrapper">
+                <div class="academic-box">
+                    <h3>Mata Kuliah Diampu</h3>
+                    <ul class="clean-list">
+                        <li>Pemrograman Web Dasar & Lanjut</li>               
+                        <li>Cloud Computing</li>
+                        <li>Manajemen Proyek Perangkat Lunak</li>
+                        <li>Manajemen Sains</li>
+                        <li>Praktek Sistem Operasi Jaringan</li>
+                        <li>Audit Sistem Informasi</li>
+                        <li>Pemrogram Berorientasi Objek 2</li>
+                    </ul>
+                </div>
+                <div class="academic-box">
+                    <h3>Jejak Akademik & Publikasi</h3>
+                    <p>Silakan kunjungi profil akademik saya untuk melihat daftar publikasi jurnal dan prosiding terbaru:</p>
+                    <div class="academic-links">
+                        <a href="#" target="_blank" class="btn btn-outline btn-sm">Google Scholar</a>
+                        <a href="#" target="_blank" class="btn btn-outline btn-sm">SINTA Kemdikbud</a>
+                        <a href="#" target="_blank" class="btn btn-outline btn-sm">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <footer class="footer" id="kontak">
+        <div class="container footer-container">
+            <div>
+                <h3>Mari Berkolaborasi</h3>
+                <p>Terbuka untuk diskusi riset, pengabdian masyarakat, maupun pengembangan proyek sistem informasi berbasis web.</p>
+                <p class="contact-email">Email: <strong>edosptwn@gmail.com</strong></p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Edo Septiawan, S.Kom., M.Kom. Dibangun dengan HTML, CSS & JavaScript.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Portofolio.js"></script>
+</body>
+</html>
